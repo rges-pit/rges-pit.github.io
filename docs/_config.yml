@@ -49,6 +49,7 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
+  - jekyll-redirect-from
 
 logo: "/assets/images/RST_icon.png"
 

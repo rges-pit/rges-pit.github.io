@@ -50,7 +50,7 @@ file with additional details.
 * [`jacscanomaly`](https://github.com/NunotaKansuke/jacscanomaly){:target="_blank"} — python package for scan-based anomaly detection in time-series light curves; Maintained: Yes (Nunota)
 * [`nbi`](https://github.com/kmzzhang/nbi.git){:target="_blank"} — posterior estimation using neural bayesian inference; Maintained: Yes (Zhang); [Zhang, Bloom, & Hernitschek (2023)](https://ui.adsabs.harvard.edu/abs/2023mla..confE..38Z/abstract){:target="_blank"}
 * [`popclass`](https://github.com/LLNL/popclass){:target="_blank"} — probabilistic lens classification; Maintained: Yes (LLNL); [Sallaberry et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025JOSS...10.7769S/abstract){:target="_blank"}
-* * [`pyAethra`](https://github.com/rges-pit/pyAethra){:target="_blank"} — A python package for the detection and alerting of microlensing and ffp candidates in Roman light curve data; Maintained: Yes (Vandorou)  
+* [`pyAethra`](https://github.com/rges-pit/pyAethra){:target="_blank"} — A python package for the detection and alerting of microlensing and ffp candidates in Roman light curve data; Maintained: Yes (Vandorou)  
 * [`pyLIMASS`](https://github.com/ebachelet/pyLIMA/tree/master/pyLIMA/pyLIMASS){:target="_blank"} — physical property estimates for lens systems; Maintained: Yes (Bachelet); [Bachelet, Hundertmark, Calchi Novati (2024)](https://ui.adsabs.harvard.edu/abs/2024AJ....168...24B/abstract){:target="_blank"}
 * [`THOR/HAMRR`](https://github.com/skterry/THOR){:target="_blank"} — data reduction pipeline and catalog service for precursor datasets in Roman GBTDS fields; Maintained: Yes (Terry); [Terry & Anderson (2026)](https://ui.adsabs.harvard.edu/abs/2026RNAAS..10..167T/abstract){:target="_blank"}
 
